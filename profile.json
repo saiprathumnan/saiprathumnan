@@ -1,0 +1,204 @@
+{
+  "username": "saiprathumnan",
+  "name": "SAI PRATHUMNAN",
+  "callsign": "SP",
+  "role": "CYBERSECURITY  ·  AI / ML  ·  EMBEDDED SYSTEMS",
+  "boot": [
+    [
+      "CYBERSECURITY MODULE",
+      "ONLINE"
+    ],
+    [
+      "AI / ML CORE",
+      "ONLINE"
+    ],
+    [
+      "EMBEDDED + IOT CONTROLLERS",
+      "ONLINE"
+    ],
+    [
+      "THREAT SCANNERS",
+      "ARMED"
+    ]
+  ],
+  "ticker": [
+    "SP-OS v2027",
+    "CHENNAI, IN",
+    "SRM IST RAMAPURAM",
+    "B.TECH CSE · CYBERSECURITY",
+    "ALL SYSTEMS NOMINAL"
+  ],
+  "dossier": [
+    [
+      "DESIGNATION",
+      "Sai Prathumnan (SP)"
+    ],
+    [
+      "TRAINING",
+      "B.Tech CSE, Cybersecurity · SRM IST Ramapuram · 2023–2027"
+    ],
+    [
+      "FIELD OPS",
+      "Cybersecurity intern · Supraja Technologies · 2025"
+    ],
+    [
+      "DIRECTIVE",
+      "Build secure systems, and use AI to make security smarter"
+    ],
+    [
+      "SIDE QUESTS",
+      "Smart rooms, wearables, anything on a Raspberry Pi"
+    ]
+  ],
+  "armory": [
+    [
+      "LANGUAGES",
+      [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "C",
+        "Java"
+      ]
+    ],
+    [
+      "FRONTEND",
+      [
+        "React",
+        "Next.js",
+        "Three.js"
+      ]
+    ],
+    [
+      "BACKEND + DATA",
+      [
+        "FastAPI",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "DuckDB"
+      ]
+    ],
+    [
+      "HARDWARE",
+      [
+        "ESP32",
+        "Raspberry Pi",
+        "Linux",
+        "Ubuntu Server"
+      ]
+    ],
+    [
+      "AI + AUTOMATION",
+      [
+        "Ollama",
+        "Local LLMs",
+        "n8n"
+      ]
+    ],
+    [
+      "DESIGN + SHIP",
+      [
+        "Figma",
+        "UI/UX",
+        "Git",
+        "Vercel"
+      ]
+    ]
+  ],
+  "suits": [
+    [
+      "CipherLayer",
+      "CipherLayer",
+      "Privacy firewall for AI chats. Swaps PAN, Aadhaar, card numbers and passwords for placeholders before a message leaves the browser.",
+      [
+        "TypeScript",
+        "Manifest V3",
+        "528 tests"
+      ]
+    ],
+    [
+      "HomeGuard",
+      "Homeguard-v1",
+      "Self-hosted home network security dashboard. Finds every device on your Wi-Fi, flags exposed services, scores risk 0 to 100.",
+      [
+        "FastAPI",
+        "React",
+        "PostgreSQL"
+      ]
+    ],
+    [
+      "ARGUS",
+      "ARGUS",
+      "Autonomous digital investigation and threat-intelligence platform.",
+      [
+        "Python",
+        "FastAPI",
+        "Next.js"
+      ]
+    ],
+    [
+      "Poseidon",
+      "poseidon",
+      "AI copilot for water-risk data. Plain-English questions become guarded SQL from a local LLM, with live basin data on a 3D globe.",
+      [
+        "React",
+        "DuckDB",
+        "Ollama"
+      ]
+    ],
+    [
+      "MedSeal",
+      "medseal",
+      "Cryptographic proof that a medicine is genuine. Built for the VeloHack'26 MedTech track.",
+      [
+        "Python",
+        "Cryptography"
+      ]
+    ],
+    [
+      "JarvisOS",
+      "JarvisOS",
+      "Smart-home dashboard for a Pi Zero 2W: Tuya, Spotify, reminders and an Android app, with zero cloud backend.",
+      [
+        "Raspberry Pi",
+        "Android"
+      ]
+    ],
+    [
+      "CRIMEATHON-26",
+      "CRIMEATHON-26",
+      "Forensic investigation pipeline built in 24 hours at the CRIMEATHON'26 cyber-investigation hackathon.",
+      [
+        "Python",
+        "Forensics"
+      ]
+    ]
+  ],
+  "hide": [
+    "DB Sentinel"
+  ],
+  "comms": [
+    [
+      "GITHUB",
+      "github.com/saiprathumnan",
+      "https://github.com/saiprathumnan"
+    ],
+    [
+      "LINKEDIN",
+      "",
+      ""
+    ],
+    [
+      "EMAIL",
+      "",
+      ""
+    ],
+    [
+      "PORTFOLIO",
+      "",
+      ""
+    ]
+  ],
+  "motto": "SUIT UP.  SHIP IT.  SECURE IT."
+}
